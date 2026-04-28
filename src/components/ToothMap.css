@@ -1,0 +1,130 @@
+.tooth-map-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+  .tooth-map-container {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.tooth-map-svg-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tooth-map-svg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.tooth-group {
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tooth-path {
+  fill: #e2e8f0;
+  stroke: #cbd5e1;
+  stroke-width: 2;
+  transition: var(--transition);
+}
+
+.tooth-path.hovered {
+  fill: #93c5fd;
+  stroke: var(--cta);
+}
+
+.tooth-path.selected {
+  fill: var(--cta);
+  stroke: var(--primary);
+}
+
+.tooth-number {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  fill: var(--primary);
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.tooth-map-hint {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  background: var(--bg-color);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+}
+
+.tooth-map-sidebar {
+  flex: 1;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+}
+
+.tooth-info-card {
+  background: var(--bg-alt);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  width: 100%;
+}
+
+.tooth-info-card h3 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.tooth-desc {
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+}
+
+.services-list h4 {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+  font-family: var(--font-body);
+}
+
+.services-list p {
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.tooth-info-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  color: var(--text-muted);
+  padding: 2rem;
+  border: 2px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-sm {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+.mt-4 {
+  margin-top: 1.5rem;
+}

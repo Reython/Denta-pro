@@ -1,0 +1,147 @@
+.calculator-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .calculator-wrapper {
+    flex-direction: row;
+    padding: 3rem;
+    gap: 4rem;
+  }
+}
+
+.calc-controls {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.calc-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.slider-value {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.calc-slider {
+  width: 100%;
+  appearance: none;
+  height: 8px;
+  border-radius: 4px;
+  background: #e2e8f0;
+  outline: none;
+  margin-bottom: 0.5rem;
+}
+
+.calc-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--cta);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(45, 140, 240, 0.4);
+  transition: transform 0.1s;
+}
+
+.calc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #94a3b8;
+  font-family: var(--font-mono);
+}
+
+.months-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-month {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-md);
+  background: white;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-month:hover {
+  border-color: var(--cta);
+}
+
+.btn-month.active {
+  background: var(--cta);
+  color: white;
+  border-color: var(--cta);
+}
+
+.calc-result {
+  flex: 1;
+  background: var(--bg-alt);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 1rem;
+}
+
+.result-item:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.result-item.highlight strong {
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+.result-item span {
+  color: var(--text-muted);
+}
+
+.text-success {
+  color: var(--success) !important;
+}
+
+.calc-note {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-top: 1rem;
+}
+
+.w-100 {
+  width: 100%;
+}

@@ -1,0 +1,63 @@
+.tech-scroll-container {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding: 1rem 0 2rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tech-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.tech-scroll-container::-webkit-scrollbar-track {
+  background: rgba(27, 58, 107, 0.1);
+  border-radius: 4px;
+}
+
+.tech-scroll-container::-webkit-scrollbar-thumb {
+  background: var(--cta);
+  border-radius: 4px;
+}
+
+.tech-card {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .tech-card {
+    flex: 0 0 350px;
+  }
+}
+
+.tech-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tech-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tech-content h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.tech-content p {
+  font-size: 0.875rem;
+  margin: 0;
+}

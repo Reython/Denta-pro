@@ -1,0 +1,119 @@
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 5rem; /* for potential fixed header */
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .hero-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.ml-2 { margin-left: 0.5rem; }
+
+.hero-subtitle {
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+  font-size: 1.25rem;
+  max-width: 500px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-image-wrapper {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image-container {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4/5;
+}
+
+.doctor-hover-card {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.doctor-hover-card strong {
+  color: var(--primary);
+  font-size: 1.125rem;
+  font-family: var(--font-heading);
+}
+
+.doctor-hover-card span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.floating-social-proof {
+  position: absolute;
+  top: 10%;
+  left: -10%;
+  background: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 100px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--primary);
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .floating-social-proof {
+    top: -20px;
+    left: 10%;
+  }
+}
